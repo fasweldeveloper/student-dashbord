@@ -1,0 +1,156 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+.dashbord{
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar{
+  width: 230px;
+  background: #172554;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.sidebar h2{
+  margin-bottom: 20px;
+}
+
+.sidebar a{
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 5px;
+}
+
+.sidebar a:hover{
+  background: #334e91;
+}
+
+.main{
+  flex: 1;
+  padding: 30px;
+}
+
+.main header{
+  background: white;
+  color: #222;
+  padding: 25px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.stats-card{
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+.stats-card h3{
+  color: #2563eb;
+  font-size: 30px;
+}
+
+.stats-card p{
+  margin-top: 10px;
+}
+
+.courses h2{
+  margin-bottom: 20px;
+}
+
+.courses-card{
+  background: white;
+  padding: 22px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.courses-card{
+  background: white;
+  padding: 22px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.courses-card p{
+  margin: 12px 0;
+}
+
+.progrss{
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progrss-fill{
+  height: 100%;
+  background: #2563eb;
+}
+
+.html{
+  width: 80px;
+}
+
+.react{
+  width: 50px;
+}
+
+.database{
+  width: 30%;
+}
+
+.footer{
+  margin-top: 40px;
+  text-align: center;
+  color: #666;
+}
+
+@media (max-width: 650px){
+  .dashbord{
+    flex-direction: column;
+  }
+
+  .sidebar{
+    width: 100%;
+    gap: 10px;
+  }
+
+  .stats{
+    grid-template-columns: 1fr;
+  }
+
+  .main{
+    padding: 15px;
+  }
+
+  .main header{
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
